@@ -1,2 +1,0 @@
-# cursor
-akuntasi app
